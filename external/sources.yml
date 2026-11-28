@@ -52,6 +52,30 @@ sources:
     tags: [engineering-workflow, tdd, debugging, architecture, issue-management, token-efficiency, feedback-loops]
     home: https://github.com/mattpocock/skills
 
+  - slug: heydamir-unslop
+    url: https://github.com/heydamir/unslop.git
+    license: CC-BY-4.0
+    category: individual-skill-pack
+    description: Turns vibecoded, AI-looking UI into a designed interface — fixes spacing, color, icons, copy, type, layout, visuals and motion in order. React, Tailwind, HTML/CSS. Attribution to Damir Sokolovsky required (CC BY 4.0).
+    tags: [design, ui, frontend, anti-slop, react, tailwind]
+    home: https://heydamir.design/unslop
+
+  - slug: kaankiziltug-logo-design-skill
+    url: https://github.com/kaankiziltug/logo-design-skill.git
+    license: MIT
+    category: individual-skill-pack
+    description: Logo and brand-mark design from brief to production files — concepts, SVG construction, testing sheets, presentation boards, export variants and guidelines; ships a classified library of 1,400+ real-world SVG logos.
+    tags: [design, logo, branding, svg, identity]
+    home: https://github.com/kaankiziltug/logo-design-skill
+
+  - slug: patch-gg-pixelfx
+    url: https://github.com/patch-gg/pixelfx.git
+    license: MIT
+    category: individual-skill-pack
+    description: 244 code-based pixel art effects and sprite animations (fire, magic, weather, UI, pickups…) with a draft/render/look/refine loop; exports sprite sheets for Godot, Unity, Phaser or canvas. Node 18+.
+    tags: [gamedev, pixel-art, vfx, sprites, animation]
+    home: https://github.com/patch-gg/pixelfx
+
   # ── Community curated lists ────────────────────────────────────────────
   - slug: sickn33-antigravity-awesome-skills
     url: https://github.com/sickn33/antigravity-awesome-skills.git
