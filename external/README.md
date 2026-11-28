@@ -40,6 +40,9 @@ working copy, not a committed mirror.
 | Slug | Repo | License | What it is |
 |------|------|---------|-----------|
 | `mattpocock-skills` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Matt Pocock's opinionated engineering workflow skills: `/tdd`, `/diagnose`, `/zoom-out`, `/grill-with-docs`, `/triage`, `/improve-codebase-architecture`, `/caveman`. Built around the principle "build a reliable feedback loop first." Install: `npx skills@latest add mattpocock/skills`. |
+| `heydamir-unslop` | [heydamir/unslop](https://github.com/heydamir/unslop) | CC-BY-4.0 | Turns vibecoded, AI-looking UI into a designed interface (React, Tailwind, HTML/CSS). Keep the author credit in any copy. Packaged zip: [`installable-zips/unslop.zip`](../installable-zips/unslop.zip). |
+| `kaankiziltug-logo-design-skill` | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | MIT | Logo ideas to full brand kit: brief, SVG concepts, tests, presentation boards, export variants; 1,400+ SVG reference library. Packaged zip: [`installable-zips/logo-design.zip`](../installable-zips/logo-design.zip). |
+| `patch-gg-pixelfx` | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | MIT | 244 code-based pixel art effects and sprite animations, exportable to sprite sheets. Needs the upstream library (cloned on first use, Node 18+). Packaged zip: [`installable-zips/pixelfx.zip`](../installable-zips/pixelfx.zip). |
 
 ### Official (Anthropic)
 

@@ -1,0 +1,35 @@
+# Installable skill zips
+
+Ready-to-upload zips of third-party skills. Each zip holds one folder with
+`SKILL.md` at its root, plus the upstream LICENSE. These are copies built on
+2026-11-28. The upstream repos (see [`external/README.md`](../external/README.md))
+are the source of truth: rebuild the zips from upstream to get updates.
+
+| Zip | Upstream | Commit | License | What it does |
+|-----|----------|--------|---------|--------------|
+| [`unslop.zip`](./unslop.zip) | [heydamir/unslop](https://github.com/heydamir/unslop) | `620163eedb` | CC-BY-4.0 (credit Damir Sokolovsky) | Makes vibe-coded apps look designed |
+| [`logo-design.zip`](./logo-design.zip) | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | `e9eaddc078` | MIT | Logo ideas and a full brand kit |
+| [`pixelfx.zip`](./pixelfx.zip) | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | `5294518ce7` | MIT | 244 pixel art effects |
+
+## Install
+
+**Claude (web, desktop, mobile app):** Settings → Capabilities → Skills →
+Upload skill → pick one zip. Repeat for each zip. Code execution must be on.
+
+**Claude Code:**
+
+```bash
+for z in unslop logo-design pixelfx; do unzip -o "$z.zip" -d ~/.claude/skills/; done
+```
+
+Restart Claude Code, then call a skill by name (`/unslop`) or describe the task.
+
+## Notes
+
+- `pixelfx.zip` contains only the skill instructions. On first use the skill
+  runs `git clone https://github.com/patch-gg/pixelfx` to get the effect
+  library, so it needs network access to github.com and Node 18+. ffmpeg is
+  optional (GIF/MP4 previews).
+- `logo-design` scripts render PNGs with `rsvg-convert`, Inkscape or a headless
+  browser if one is installed; Python 3 is required.
+- `unslop` keeps its CC BY 4.0 credit in `SKILL.md`; keep it in any copy.
