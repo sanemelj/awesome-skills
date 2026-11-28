@@ -13,8 +13,11 @@ are the source of truth: rebuild the zips from upstream to get updates.
 
 ## Install
 
-**Claude (web, desktop, mobile app):** Settings → Capabilities → Skills →
-Upload skill → pick one zip. Repeat for each zip. Code execution must be on.
+**Claude (web, desktop app):** Customize → Skills → "+" → "+ Create skill" →
+"Upload a skill" → pick one zip. Repeat for each zip. Code execution must be
+on: Settings → Capabilities → "Code execution and file creation" (or "Create
+and edit files" in the newer layout). The folder name inside each zip matches
+the skill `name`, as the upload requires.
 
 **Claude Code:**
 
